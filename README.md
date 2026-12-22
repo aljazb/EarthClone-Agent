@@ -8,3 +8,5 @@
 4. Submit via the portal API and track the manual decision in your account.
 
 Never open issues or pull requests containing assignments, tokens, private data, source imagery or model files. If a code leaks, withdraw the assignment in the portal.
+
+For detailed assignments see the [metric facade builder](facade.py) and the detailed building section of the guide. Optional per-triangle colors use #RRGGBB.
